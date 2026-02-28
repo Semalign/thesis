@@ -1,20 +1,18 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
 
-# Run and deploy your AI Studio app
+# 5G Open RAN Roadmap Tracker
 
-This contains everything you need to run your app locally.
+This project is a full-stack web application developed to track tasks, milestones, and progress during a 5G Open RAN testbed project. It was created as a practical engineering tool to support structured implementation and documentation.
 
-View your app in AI Studio: https://ai.studio/apps/3b993994-40ec-4bbd-baf7-6a8ffd6c7381
+---
 
-## Run Locally
+## Local Deployment
 
-**Prerequisites:**  Node.js
+### Prerequisites
+- Node.js v18 or newer  
+- npm v9 or newer  
 
+### Installation
+Clone or download the repository, then install dependencies:
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+npm install
